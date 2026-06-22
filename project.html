@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Patient Registration form</title>
+</head>
+<body>
+    <h1>Patient Registration form</h1>
+    <P>Fill all the fields below</P>
+    <form>
+        <label for="fname">Firstname</label><br>
+        <input type="text"id = "fname" name="fname"><br>
+        <label for="email">Email address</label><br>
+        <input type="text"id = "email" name="email"><br>
+        <label for="Phone Number">Phone Number</label><br>
+        <input type="tel"id = "Phone Number" name="Phone Number"><br>
+    <br><br>
+        <input type="radio"id ="other"name = "Gender" value="Male">
+        <label for="Male">Male</label>
+        <input type="radio"id ="other"name = "Gender" value="Female">
+        <label for="Female">Female</label>
+        <input type="radio"id ="other"name = "Gender" value="Other">
+        <label for="Other">Other</label>
+        <br><br>
+        <input type="checkbox"id = "Service"name = "service 1" value = "Consultation">
+        <label for="Consultation">A service for Consultation</label>
+        <input type="checkbox"id = "Service"name = "service 2" value = "Laboratory Test">
+        <label for="Consultation">A service for Laboratory Test</label>
+        <input type="checkbox"id = "Service"name = "service 3" value = "Pharmacy">
+        <label for="Pharmacy">A service for Pharmacy</label><br>
+    <br><br>
+        <Label for="country">Country</Label><br>
+        <select name="Country" id="Country">
+        <option value="Spain">Spain</option><br>
+        <option value="Argentina">Argentina</option><br>
+        <option value="Brazil">Brazil</option><br>
+    <br><br>
+
+
+    <label for="comment">Additional comment:</label><br>
+    <textarea id="comment" name="comment" ></textarea>
+
+    <br><br>
+    <input type="submit" value="submit">
+    <input type="reset"value = "Reset">
+    </form>
+</body>
+</html>
